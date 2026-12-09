@@ -1,0 +1,11 @@
+[package]
+name = "mini-redis"
+version = "0.1.0"
+edition = "2021"
+description = "A tiny Redis-compatible server written in Rust"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+lto = true
